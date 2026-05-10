@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>THE HIDDEN SWITCH - Where Her Mind Turns On</title>
+
+<meta name="description" content="Unlock the hidden psychological triggers that make her obsessed with you. Instant PDF download for ₹99 only.">
+<meta property="og:title" content="THE HIDDEN SWITCH">
+<meta property="og:description" content="Where Her Mind Turns On">
+<meta property="og:image" content="https://i.ibb.co/6RGV2H58/IMG-20251002-WA0002.jpg">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#05010A;
+  --card:rgba(255,255,255,0.06);
+  --purple:#6A00FF;
+  --purple2:#9D4DFF;
+  --gold:#F6D68A;
+  --text:#FFFFFF;
+  --muted:#BDBDBD;
+  --green:#25D366;
+  --border:rgba(255,255,255,0.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Inter',sans-serif;
+  background:radial-gradient(circle at top right, rgba(106,0,255,.18), transparent 45%), var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,92%);margin:auto}
+section{padding:70px 0}
+h1,h2,h3{
+  font-family:'Cinzel',serif;
+  line-height:1.2;
+}
+h1{font-size:clamp(2.2rem,5vw,4.4rem)}
+h2{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:20px}
+p{color:var(--muted)}
+.glass{
+  background:var(--card);
+  backdrop-filter:blur(14px);
+  border:1px solid var(--border);
+  border-radius:22px;
+  box-shadow:0 15px 45px rgba(0,0,0,.35);
+}
+.btn{
+  display:inline-block;
+  background:linear-gradient(135deg,var(--green),#1ebe5d);
+  color:#fff;
+  font-weight:800;
+  padding:16px 28px;
+  border-radius:999px;
+  box-shadow:0 10px 30px rgba(37,211,102,.35);
+  transition:.3s;
+}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+.badge{
+  display:inline-block;
+  background:rgba(106,0,255,.18);
+  border:1px solid rgba(157,77,255,.35);
+  color:var(--gold);
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:.82rem;
+  font-weight:700;
+}
+.grid{
+  display:grid;
+  gap:24px;
+}
+.cards-3{
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.cards-4{
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+.card{
+  padding:26px;
+}
+.card h3{
+  font-size:1.05rem;
+  margin-bottom:10px;
+}
+.center{text-align:center}
+.mt-20{margin-top:20px}
+.mt-30{margin-top:30px}
+.mt-40{margin-top:40px}
+
+/* Header */
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  background:rgba(5,1,10,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 0;
+  gap:15px;
+}
+.logo{
+  font-family:'Cinzel',serif;
+  font-size:1.15rem;
+  font-weight:700;
+}
+.small{
+  font-size:.8rem;
+  color:var(--gold);
+}
+
+/* Hero */
+.hero{
+  padding-top:50px;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.book-wrap{
+  position:relative;
+}
+.book-wrap::before{
+  content:"";
+  position:absolute;
+  inset:10%;
+  background:radial-gradient(circle, rgba(106,0,255,.55), transparent 70%);
+  filter:blur(40px);
+  z-index:-1;
+}
+.book{
+  border-radius:18px;
+  box-shadow:0 30px 70px rgba(106,0,255,.25);
+}
+.price-box{
+  padding:24px;
+  margin-top:25px;
+}
+.old-price{
+  text-decoration:line-through;
+  color:#888;
+}
+.new-price{
+  font-size:2.4rem;
+  font-weight:800;
+  color:var(--gold);
+}
+.stars{
+  color:#FFD700;
+  margin-top:12px;
+}
+.trust-text{
+  font-size:.9rem;
+  margin-top:12px;
+}
+
+/* Lists */
+ul.clean{
+  list-style:none;
+  display:grid;
+  gap:12px;
+}
+ul.clean li::before{
+  content:"✔ ";
+  color:var(--green);
+  font-weight:bold;
+}
+
+/* Social Proof */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.gallery img{
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.08);
+}
+
+/* FAQ */
+.faq-item{
+  border:1px solid var(--border);
+  border-radius:16px;
+  overflow:hidden;
+  margin-bottom:15px;
+  background:var(--card);
+}
+.faq-question{
+  padding:18px 20px;
+  cursor:pointer;
+  font-weight:700;
+}
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .35s ease;
+  padding:0 20px;
+}
+.faq-answer p{
+  padding-bottom:18px;
+}
+
+/* Final CTA */
+.final-cta{
+  background:linear-gradient(135deg, rgba(106,0,255,.22), rgba(157,77,255,.12));
+  border:1px solid rgba(157,77,255,.2);
+  border-radius:30px;
+  padding:50px 30px;
+}
+
+/* Floating Button */
+.floating-cta{
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:0;
+  z-index:1000;
+  padding:12px 14px;
+  background:rgba(5,1,10,.92);
+  backdrop-filter:blur(14px);
+  border-top:1px solid rgba(255,255,255,.08);
+}
+.floating-cta a{
+  display:block;
+  text-align:center;
+  background:linear-gradient(135deg,var(--green),#1ebe5d);
+  color:#fff;
+  padding:14px 20px;
+  border-radius:16px;
+  font-weight:800;
+  animation:pulse 2s infinite;
+}
+.floating-cta small{
+  display:block;
+  margin-top:4px;
+  font-size:.75rem;
+  opacity:.9;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}
+  70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}
+  100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+
+/* Fade-in */
+.fade{
+  opacity:0;
+  transform:translateY(20px);
+  transition:.6s ease;
+}
+.fade.show{
+  opacity:1;
+  transform:none;
+}
+
+@media(max-width:768px){
+  .hero-grid{
+    grid-template-columns:1fr;
+  }
+  section{
+    padding:55px 0;
+  }
+  body{
+    padding-bottom:95px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div>
+      <div class="logo">THE HIDDEN SWITCH</div>
+      <div class="small">Instant PDF Delivery</div>
+    </div>
+    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20want%20to%20buy%20The%20Hidden%20Switch%20eBook" class="btn">Buy Now ₹99</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="book-wrap fade">
+      <img class="book" loading="lazy" src="https://i.ibb.co/6RGV2H58/IMG-20251002-WA0002.jpg" alt="The Hidden Switch Book Cover">
+    </div>
+    <div class="fade">
+      <span class="badge">🔥 BESTSELLING RELATIONSHIP PSYCHOLOGY eBOOK</span>
+      <h1 class="mt-20">Unlock The Hidden Psychological Triggers That Make Her Obsessed With You</h1>
+      <p class="mt-20">
+        Discover the secret emotional switches that spark attraction, deepen desire, and make you unforgettable.
+      </p>
+
+      <div class="glass price-box">
+        <div class="old-price">₹499</div>
+        <div class="new-price">₹99</div>
+        <p>📥 Instant PDF Delivery • ♾ Lifetime Access</p>
+        <div class="stars">★★★★★ 4.9/5 Rated by 1,200+ Readers</div>
+        <p class="mt-20">⏳ Limited-Time Introductory Price</p>
+        <a class="btn mt-20" href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20want%20to%20buy%20The%20Hidden%20Switch%20eBook">Get Instant Access Now</a>
+        <div class="trust-text">🔒 Secure Payment • 📥 Instant Delivery • 📱 Read on Any Device</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid cards-4">
+      <div class="glass card center"><h3>1,200+ Copies Sold</h3></div>
+      <div class="glass card center"><h3>Instant PDF Download</h3></div>
+      <div class="glass card center"><h3>Lifetime Access</h3></div>
+      <div class="glass card center"><h3>100% Private Purchase</h3></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">Ever Wonder Why Some Men Naturally Trigger Intense Attraction?</h2>
+    <ul class="clean mt-30">
+      <li>She loses interest too quickly</li>
+      <li>Conversations feel boring</li>
+      <li>You get ignored or friend-zoned</li>
+      <li>Attraction fades after initial excitement</li>
+      <li>You don't understand what truly turns her on mentally</li>
+      <li>You feel like you're trying too hard</li>
+    </ul>
+    <p class="center mt-30"><strong>Attraction isn't random. It's psychological.</strong></p>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">What You'll Gain After Reading This Book</h2>
+    <div class="grid cards-3 mt-40">
+      <div class="glass card"><h3>Understand Female Psychology Deeply</h3></div>
+      <div class="glass card"><h3>Trigger Emotional Attraction Naturally</h3></div>
+      <div class="glass card"><h3>Create Powerful Tension and Desire</h3></div>
+      <div class="glass card"><h3>Avoid Mistakes That Kill Attraction</h3></div>
+      <div class="glass card"><h3>Build Confidence and Magnetic Presence</h3></div>
+      <div class="glass card"><h3>Become More Memorable and Irresistible</h3></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">Inside The Hidden Switch</h2>
+    <ul class="clean mt-30">
+      <li>Psychological triggers that intensify attraction</li>
+      <li>Emotional patterns that increase desire</li>
+      <li>Conversation techniques that create intrigue</li>
+      <li>How to become mentally stimulating</li>
+      <li>Confidence frameworks that boost presence</li>
+      <li>Attraction principles rooted in psychology</li>
+      <li>Mistakes that instantly reduce interest</li>
+      <li>How to create mystery and anticipation</li>
+    </ul>
+    <p class="center mt-30">Educational content focused on psychology, communication, and relationship dynamics.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">Perfect For You If...</h2>
+    <ul class="clean mt-30">
+      <li>You want to understand attraction psychology</li>
+      <li>You struggle to keep her interested</li>
+      <li>You get friend-zoned often</li>
+      <li>You want stronger emotional connections</li>
+      <li>You want to improve confidence and communication</li>
+      <li>You are serious about becoming more attractive</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">Real Readers. Real Results.</h2>
+    <p class="center mt-20">🔥 Already Trusted by 1,200+ Readers Across India</p>
+    <div class="gallery mt-40">
+      <img loading="lazy" src="https://i.ibb.co/1GxQNQxH/IMG-20260510-174234.jpg" alt="">
+      <img loading="lazy" src="https://i.ibb.co/j7G4jTr/IMG-20260510-174208.jpg" alt="">
+      <img loading="lazy" src="https://i.ibb.co/S4C7rXPn/IMG-20260510-174137.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">What Readers Are Saying</h2>
+    <div class="grid cards-3 mt-40">
+      <div class="glass card">★★★★★<p>"This book completely changed how I understand attraction."</p></div>
+      <div class="glass card">★★★★★<p>"Worth much more than ₹99."</p></div>
+      <div class="glass card">★★★★★<p>"Powerful and easy to apply."</p></div>
+      <div class="glass card">★★★★★<p>"One of the most interesting books I've read."</p></div>
+      <div class="glass card">★★★★★<p>"Professional and genuinely helpful."</p></div>
+      <div class="glass card">★★★★★<p>"Instant value from the first few pages."</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">What's Included</h2>
+    <div class="grid cards-3 mt-40">
+      <div class="glass card"><h3>Detailed PDF eBook</h3></div>
+      <div class="glass card"><h3>Actionable Psychological Insights</h3></div>
+      <div class="glass card"><h3>Step-by-Step Frameworks</h3></div>
+      <div class="glass card"><h3>Real-World Examples</h3></div>
+      <div class="glass card"><h3>Mobile-Friendly Format</h3></div>
+      <div class="glass card"><h3>Instant Download</h3></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <div class="glass card center">
+      <h2>🎁 Exclusive Bonus Included</h2>
+      <p><strong>Seduction Psychology Hinglish Edition</strong></p>
+      <p>Value: ₹499 FREE</p>
+      <p>Total Value: ₹998</p>
+      <h3 style="margin-top:15px;color:var(--gold)">Today You Pay: ₹99 Only</h3>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <h2 class="center">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">How will I receive the book?</div>
+      <div class="faq-answer"><p>You'll receive the PDF instantly after payment on WhatsApp.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is this a physical book?</div>
+      <div class="faq-answer"><p>No, this is a digital PDF eBook.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Can I read it on my phone?</div>
+      <div class="faq-answer"><p>Yes, it works perfectly on Android, iPhone, tablet, and laptop.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is the payment secure?</div>
+      <div class="faq-answer"><p>Yes, your purchase is handled securely and delivered privately.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">How long do I get access?</div>
+      <div class="faq-answer"><p>Lifetime access.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is this suitable for beginners?</div>
+      <div class="faq-answer"><p>Yes, the concepts are clearly explained and easy to understand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container fade">
+    <div class="final-cta center">
+      <h2>Ready to Unlock the Psychology of Attraction?</h2>
+      <p class="mt-20">
+        Get instant access to THE HIDDEN SWITCH and start understanding the mental triggers behind attraction.
+      </p>
+      <h3 class="mt-30">Total Value: ₹998</h3>
+      <h2 style="color:var(--gold);margin-top:10px;">Today Only ₹99</h2>
+      <a class="btn mt-30" href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20want%20to%20buy%20The%20Hidden%20Switch%20eBook">Buy Now on WhatsApp</a>
+      <p class="mt-20">⚡ Introductory price may increase soon.</p>
+    </div>
+  </div>
+</section>
+
+<div class="floating-cta">
+  <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20want%20to%20buy%20The%20Hidden%20Switch%20eBook">
+    🔥 Buy Now ₹99
+    <small>Instant PDF Delivery</small>
+  </a>
+</div>
+
+<script>
+// FAQ
+document.querySelectorAll('.faq-question').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const answer = q.nextElementSibling;
+    const isOpen = answer.style.maxHeight;
+    document.querySelectorAll('.faq-answer').forEach(a=>a.style.maxHeight=null);
+    if(!isOpen){
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// Fade-in on scroll
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:0.15});
+
+document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
